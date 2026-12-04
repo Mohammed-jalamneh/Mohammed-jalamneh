@@ -1,120 +1,97 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7B2CBF&height=200&section=header&text=MOHAMMED%20JALAMNEH&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%" />
 
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=9D4EDD&center=true&vCenter=true&width=600&lines=Software+Engineer;Backend+%26+Core+Systems;Enterprise+Architecture;C%2B%2B+%26+Object-Oriented+Design" alt="Typing SVG" /></a>
+<h1>Mohammed Jalamneh</h1>
 
-  <br/>
+<img src="./banner.gif" alt="Banner" width="100%" />
 
-  <img src="https://img.shields.io/badge/Academic_GPA-3.9_/_4.0-7B2CBF?style=for-the-badge&logo=googlescholar&logoColor=white" />
-  <img src="https://img.shields.io/badge/Location-Irbid,_Jordan-4A0E4E?style=for-the-badge&logo=googlemaps&logoColor=white" />
+<p><sub>RECRUITER SIGNAL BRIEF · mohammed-jalamneh</sub></p>
+<h2>Backend or systems engineer</h2>
+<p>Programmer | CS Student 3rd | Passionate about OOP, C# | Focused on writing Clean, Scalable Code and building Real-World Projects to benefit the WORLD.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Irbid , Jordan</sub></p>
+<p><a href="https://github.com/mohammed-jalamneh">GitHub</a></p>
 
-  <br/><br/>
-
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-7B2CBF?style=for-the-badge&logo=Web&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/mohammed-jalamneh-18931a3b6/"><img src="https://img.shields.io/badge/LinkedIn-4A0E4E?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:mohammedjalamnehbs5@gmail.com"><img src="https://img.shields.io/badge/Email-7B2CBF?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/Mohammed-jalamneh"><img src="https://img.shields.io/badge/GitHub-4A0E4E?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-  <br/><br/>
-
-  <img src="https://komarev.com/ghpvc/?username=Mohammed-jalamneh&label=Profile%20Views&color=7B2CBF&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/Mohammed-jalamneh?label=Followers&style=flat-square&color=4A0E4E" />
-  <img src="https://img.shields.io/github/stars/Mohammed-jalamneh?style=flat-square&color=7B2CBF" />
 </div>
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=mohammed-jalamneh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F234012929%3Fu%3D0439c8d8aaf64b812a377140a01b327fceb5c48e%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=mohammed-jalamneh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F234012929%3Fu%3D0439c8d8aaf64b812a377140a01b327fceb5c48e%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Mohammed Jalamneh GitHub proof metrics" />
+</picture>
+</p>
 
-## 👨‍💻 About Me
+<h2>What teams can evaluate quickly</h2>
 
-I am a Software Engineer and 3rd-year Computer Science student at **Al-Balqa Applied University (BAU)**, maintaining a **3.9/4.0 GPA**. My core focus is on **.NET Backend Development**, system architecture, and building production-grade enterprise software with clean OOP principles and robust database design.
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · C# · C++ · C</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories · 14 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>133 contributions · 52 active days</p></td>
+</tr>
+</table>
 
-### 🎯 Key Strengths & Technical Focus:
-- **Core .NET & Architecture:** Multi-tier architectural patterns, Clean OOP, WinForms/WPF, Background & Windows Services, and asynchronous programming.
-- **Relational Databases & Performance:** Deep SQL Server internals, advanced T-SQL, ACID transaction management, stored procedures, and schema normalization.
-- **Problem Solving & Systems:** Advanced algorithms, algorithmic data structures, complexity analysis ($O(n)$ optimization), and writing low-overhead code.
+<p><sub>Programmer | CS Student 3rd | Passionate about OOP, C# | Focused on writing Clean, Scalable Code and building Real-World Projects to benefit the WORLD.</sub></p>
 
-**Open To:** .NET / Backend Developer Roles & Internships
+<h2>Proof at a glance</h2>
 
----
-
-## 🚀 Featured Projects
-
-<details>
-<summary><b>🏢 Driving and Vehicle Licensing Department (DVLD) , Click to Show More...</b></summary>
-<br>
-
-An enterprise-grade desktop management system developed to automate licensing workflows and regulatory operations using a modular architecture.
-
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | C#, .NET Windows Forms, MS SQL Server, ADO.NET |
-| **Scale** | Multi-tier enterprise system (`DVLD`, `DVLD_Business`, `DVLD_DataAccess`) |
-| **Performance** | Optimized parameterized data access, indexed SQL queries, and efficient state binding |
-| **Security** | SHA-256 cryptographic password hashing, fail-fast validation, and role-based permissions |
-| **Impact** | Fully automated driver testing, license issuance, international permits, and detention tracking |
-| **Repository** | [View Source](https://github.com/Mohammed-jalamneh/DVLD) |
-
-*Professional Explanation:* Architected a production-ready system utilizing strict **3-Tier Architecture** to completely isolate presentation, business validation, and database operations. Implemented robust data integrity rules, appointment scheduling pipelines, and cryptographic authentication to ensure secure, scalable record management.
-
-<img width="100%" alt="dvld-architecture" src="https://github.com/user-attachments/assets/021620ed-2113-4442-ba29-8ebb706772d8" />
-
-</details>
-
-<details>
-<summary><b>🏦 Bank Management System , Click to Show More...</b></summary>
-<br/>
-
-A comprehensive enterprise-grade banking platform engineered using strict Object-Oriented Programming principles.
-
-| Attribute | Details |
-| :--- | :--- |
-| **Stack** | C++, Core OOP |
-| **Scale** | Multi-class architecture (`clsBankClient`, `clsLoginRegister`) |
-| **Performance** | Optimized memory allocation and file handling |
-| **Security** | Secure login/registration flows |
-| **Impact** | Established foundational banking logic and state management |
-| **Repository** | [View Source](https://github.com/Mohammed-jalamneh/BankSystem) |
-
-*Professional Explanation:* Architected a fully encapsulated banking system prioritizing clean code and modularity. Designed specific classes for client management and authentication to ensure strict separation of concerns and robust data validation.
-
-<img width="100%" alt="BankSystem-architecture" src="https://github.com/user-attachments/assets/a225aed5-286b-48e1-baa9-3d0f20404438" />
-
-</details>
-
----
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Mohammed-jalamneh&theme=dark&hide_border=false&border_radius=5&fire=EB8C00&ring=EB8C00&currStreakLabel=EB8C00" alt="GitHub Streak" width="49%" />
-  <br/><br/>
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Mohammed-jalamneh&layout=compact&theme=dark&hide_border=false&border_radius=5&langs_count=6" alt="Most Used Languages" width="42%" />
-</div>
-
----
-
-## 🏆 Achievements
-
-| Recognition | Details |
-| :--- | :--- |
-| **Academic Excellence** | Maintained a top-tier 3.9/4.0 GPA in the Faculty of Computer Science. |
-| **Roadmap Progression** | Successfully completed advanced modules (Courses 1-24) in the ProgrammingAdvices roadmap. |
-
----
-
-## 💼 Experience
-
-- Architected custom data structures, core utility frameworks, and database schemas.
-- Mastered memory management, OOP design patterns, and system logic optimization.
-- Developed fully functional backend systems simulating real-world business requirements.
-- **Skills:** C++, C#, SQL, Enterprise Architecture, Problem Solving.
-
----
-
-## 📈 Coding Profiles
-
-<div align="center">
-  <a href="https://codeforces.com/"><img src="https://img.shields.io/badge/Codeforces-Competitive_Programming-4A0E4E?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
-</div>
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>11</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>14</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>133</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>169</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 
 
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=mohammed-jalamneh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F234012929%3Fu%3D0439c8d8aaf64b812a377140a01b327fceb5c48e%26v%3D4&repos=mohammed-jalamneh%2FDVLD%2Cmohammed-jalamneh%2FBankSystem&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=mohammed-jalamneh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F234012929%3Fu%3D0439c8d8aaf64b812a377140a01b327fceb5c48e%26v%3D4&repos=mohammed-jalamneh%2FDVLD%2Cmohammed-jalamneh%2FBankSystem&v=recruiter-projects-1&mode=dark" width="100%" alt="Mohammed Jalamneh selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Mohammed-jalamneh/DVLD">DVLD</a></h3>
+<p>Desktop application for the Driving and Vehicle Licensing Department, built with C#, Windows Forms, and SQL Server using a 3-Tier Architecture.</p>
+<p><sub>C# · ⭐ 3 · 🍴 0</sub></p>
+<p><a href="https://github.com/Mohammed-jalamneh/DVLD">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Mohammed-jalamneh/BankSystem">BankSystem</a></h3><p>A comprehensive C++ Bank System implementing OOP concepts and data persistence through File Handling.</p><p><sub>C++ · ⭐ 2</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=mohammed-jalamneh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F234012929%3Fu%3D0439c8d8aaf64b812a377140a01b327fceb5c48e%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=mohammed-jalamneh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F234012929%3Fu%3D0439c8d8aaf64b812a377140a01b327fceb5c48e%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Mohammed Jalamneh technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="33%" align="center"><strong>C#</strong><br /><sub>57% of public code</sub></td>
+<td width="33%" align="center"><strong>C++</strong><br /><sub>43% of public code</sub></td>
+<td width="33%" align="center"><strong>C</strong><br /><sub>0% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=mohammed-jalamneh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F234012929%3Fu%3D0439c8d8aaf64b812a377140a01b327fceb5c48e%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=mohammed-jalamneh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F234012929%3Fu%3D0439c8d8aaf64b812a377140a01b327fceb5c48e%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Mohammed Jalamneh contribution activity" />
+</picture>
+</p>
