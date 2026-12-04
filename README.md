@@ -25,7 +25,6 @@
 </tr>
 </table>
 
-<p><sub>Programmer | CS Student 3rd | Passionate about OOP, C# | Focused on writing Clean, Scalable Code and building Real-World Projects to benefit the WORLD.</sub></p>
 
 <h2>Proof at a glance</h2>
 
