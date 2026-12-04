@@ -1,15 +1,15 @@
 <div align="center">
 
-<h1>Mohammed Jalamneh</h1>
+<h1>Hey I'm Mohammed jalamneh</h1>
+
+
+<h2>Backend Developer (C#, .Net)</h2>
+<p>Programmer | CS Student 4rd |C# , .Net , RESTful API| Focused on writing Clean, building Real-World Projects to benefit the WORLD.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Irbid , Jordan</sub></p>
 
 <img src="./banner.gif" alt="Banner" width="100%" />
 
-<p><sub>RECRUITER SIGNAL BRIEF · mohammed-jalamneh</sub></p>
-<h2>Backend or systems engineer</h2>
-<p>Programmer | CS Student 3rd | Passionate about OOP, C# | Focused on writing Clean, Scalable Code and building Real-World Projects to benefit the WORLD.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Irbid , Jordan</sub></p>
-<p><a href="https://github.com/mohammed-jalamneh">GitHub</a></p>
 
 </div>
 
