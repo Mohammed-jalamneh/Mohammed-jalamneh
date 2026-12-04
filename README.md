@@ -13,12 +13,7 @@
 
 </div>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=mohammed-jalamneh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F234012929%3Fu%3D0439c8d8aaf64b812a377140a01b327fceb5c48e%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=mohammed-jalamneh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F234012929%3Fu%3D0439c8d8aaf64b812a377140a01b327fceb5c48e%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Mohammed Jalamneh GitHub proof metrics" />
-</picture>
-</p>
+
 
 <h2>What teams can evaluate quickly</h2>
 
@@ -43,6 +38,12 @@
 </tr>
 </table>
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=mohammed-jalamneh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F234012929%3Fu%3D0439c8d8aaf64b812a377140a01b327fceb5c48e%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=mohammed-jalamneh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F234012929%3Fu%3D0439c8d8aaf64b812a377140a01b327fceb5c48e%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Mohammed Jalamneh GitHub proof metrics" />
+</picture>
+</p>
 
 
 <h2>Selected work</h2>
