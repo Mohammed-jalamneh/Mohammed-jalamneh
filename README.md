@@ -8,7 +8,7 @@
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Irbid , Jordan</sub></p>
 
-<img src="./banner.gif" alt="Banner" width="100%" />
+<img src="./banner.gif" alt="Banner" width="65%" />
 
 
 </div>
